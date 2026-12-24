@@ -9,10 +9,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: KrampusAbility
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -30,4 +26,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: KrampusAbility
-          path: KrampusAbility/build/libs/*.jar
+          path: build/libs/*.jar
